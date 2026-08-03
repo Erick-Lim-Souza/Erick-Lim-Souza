@@ -1,6 +1,3 @@
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/bc44cc9b-2bf8-4fc8-99db-fad74827394f" alt="Header GitHub" width="100%">
-  
   # Olá! Eu sou Erick de Lima Souza 👋
   ### 📊 Analista de Dados | 👨‍💻 Desenvolvedor & Entusiasta Tech
 </div>
