@@ -53,7 +53,6 @@ Sou apaixonado por tecnologia, inteligência de dados e aprendizado contínuo. C
 Se você também é apaixonado por tecnologia e inovação, adoraria trocar ideias e colaborar em projetos incríveis.
 
 <div align="center">
-  <a href="https://ericklima-dev.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Meu_Portfólio-%230077B5.svg?style=for-the-badge&logo=google-chrome&logoColor=white"></a>
+  <a href="https://erickanalytics.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Meu_Portfólio-%230077B5.svg?style=for-the-badge&logo=google-chrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/erick-souza-70404686/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.dio.me/users/erickdelimasouza" target="_blank"><img src="https://img.shields.io/badge/DIO.me-302E65?style=for-the-badge&logo=codeigniter&logoColor=white"></a>
 </div>
